@@ -1,0 +1,184 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:
+  linear-gradient(135deg,#0f1a0f,#1f3b1f,#3d5c2f);
+  color:white;
+  padding:20px;
+}
+
+.container{
+  width:400px;
+  background:rgba(18,30,18,0.75);
+  padding:25px;
+  border-radius:25px;
+  box-shadow:0 0 25px rgba(76,175,80,0.3);
+  border:2px solid #6b8e23;
+  backdrop-filter: blur(10px);
+}
+
+h1{
+  text-align:center;
+  margin-bottom:20px;
+  color:#b7d36b;
+  font-size:32px;
+}
+
+.balance-box{
+  background:#243424;
+  padding:20px;
+  border-radius:20px;
+  text-align:center;
+  margin-bottom:20px;
+  border:1px solid #6b8e23;
+}
+
+.balance-box h2{
+  color:#d8e9a8;
+}
+
+.balance-box h3{
+  margin-top:10px;
+  font-size:34px;
+  color:#9acd32;
+}
+
+.summary{
+  display:flex;
+  gap:15px;
+  margin-bottom:20px;
+}
+
+.income-box,
+.expense-box{
+  flex:1;
+  background:#243424;
+  padding:15px;
+  border-radius:15px;
+  text-align:center;
+  border:1px solid #6b8e23;
+}
+
+.income-box h4,
+.expense-box h4{
+  color:#d8e9a8;
+}
+
+.income-box p{
+  color:#7CFC00;
+  margin-top:8px;
+  font-size:20px;
+}
+
+.expense-box p{
+  color:#c5e17a;
+  margin-top:8px;
+  font-size:20px;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  margin-bottom:25px;
+}
+
+input,
+select{
+  padding:13px;
+  border:none;
+  outline:none;
+  border-radius:12px;
+  background:#314631;
+  color:white;
+  font-size:15px;
+  border:1px solid #6b8e23;
+}
+
+input::placeholder{
+  color:#d6e5b1;
+}
+
+button{
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:#6b8e23;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+  font-weight:bold;
+}
+
+button:hover{
+  background:#9acd32;
+  transform:scale(1.03);
+}
+
+.history h2{
+  margin-bottom:15px;
+  color:#d8e9a8;
+}
+
+#list{
+  list-style:none;
+}
+
+.transaction{
+  background:#243424;
+  padding:14px;
+  border-radius:12px;
+  margin-bottom:12px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-left:6px solid #9acd32;
+}
+
+.plus{
+  border-right:5px solid #7CFC00;
+}
+
+.minus{
+  border-right:5px solid #c5e17a;
+}
+
+.delete-btn{
+  background:#556b2f;
+  border:none;
+  color:white;
+  padding:6px 10px;
+  border-radius:8px;
+  cursor:pointer;
+  margin-left:10px;
+}
+
+.delete-btn:hover{
+  background:#9acd32;
+}
+
+.transaction-info{
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+}
+
+.transaction-info h4{
+  font-size:16px;
+  color:white;
+}
+
+.transaction-info small{
+  color:#d8e9a8;
+  font-size:12px;
+}
